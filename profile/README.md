@@ -24,9 +24,9 @@ UAVs and mobile robots**.
 | Project | What we do | Repository |
 |---|---|---|
 | 🤖 **Humanoid Robots** | Middle- and adult-size humanoids for the RoboCup Humanoid Soccer League and RCAP Beijing Masters. | [Pumanoids](https://github.com/LIRA-UNAM/Pumanoids) |
-| 🚁 **Drones & UAVs** | Autonomous micro air vehicles for exploration, mapping, human recognition and task planning. | — |
-| 🚙 **Rover** | Ground vehicles for outdoor exploration and Mars-rover-style missions. | — |
-| 📍 **Mobile Robots Research** | Navigation, localization and path planning on wheeled and legged robots. | — |
+| 🚁 **Drones & UAVs** | Autonomous micro air vehicles for exploration, mapping, human recognition and task planning. | [X500_IMAV2026](https://github.com/LIRA-UNAM/X500_IMAV2026) |
+| 🚙 **Rover** | Ground vehicles for outdoor exploration and Mars-rover-style missions. | [Pumas-Rover](https://github.com/LIRA-UNAM/Pumas-Rover) |
+| 📍 **Mobile Robots Research** | Navigation, localization and path planning on wheeled and legged robots. | [Go2-Software](https://github.com/LIRA-UNAM/Go2-Software) |
 | 🚗 **AutoModel Car** | Autonomous navigation for scale model cars. | — |
 | 🦾 **Robotic Arms** | Manipulation for industrial and service robots. | — |
 
